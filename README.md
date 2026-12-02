@@ -58,11 +58,9 @@
 
 # 
 
-# \- Russian costs \~1.4x more tokens than English for the same meaning.
-
-# \- Generation speed does not depend on language; token count does.
-
-# \- CPU prefill (\~45 tok/s) means a 2,000-token RAG prompt waits \~40 s
+\- Russian costs \~1.4x more tokens than English for the same meaning.
+\- Generation speed does not depend on language; token count does.
+\- CPU prefill (\~45 tok/s) means a 2,000-token RAG prompt waits \~40 s
 
 # &#x20; for the first token, so RAG needs a GPU.
 
